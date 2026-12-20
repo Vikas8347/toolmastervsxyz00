@@ -1,12 +1,12 @@
-# ToolMasterVS — Complete 1043 Free Online Tools Reference
+# ToolMasterVS — Complete 1,047-Tool Directory (llms-full.txt)
 
-> Complete machine-readable catalog of all 1043 free, 100% client-side browser tools available on ToolMasterVS (https://www.toolmastervs.co.in/). Zero sign-up, zero file uploads, zero watermarks. Last updated: 2026-12-12.
+> Updated: 2026-12-20 | Canonical: https://www.toolmastervs.co.in/ | Total Tools: 1047
+
+
 
 ## AI & Writing Tools (54 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=ai
-
-- [AI Humanizer](https://www.toolmastervs.co.in/?tool=ai-humanizer): Rewrite robotic AI-generated text into natural, human-sounding prose with zero API limits and 100% privacy.
-- [AI Email Generator](https://www.toolmastervs.co.in/?tool=ai-email-generator): Generate ready-to-send professional, sales, job application, follow-up and client emails instantly without any API.
+- [AI Humanizer (Free, No API)](https://www.toolmastervs.co.in/ai-humanizer/): Transform stiff, robotic AI drafts into clear, natural, human-sounding writing locally in your browser. Zero API limits, zero signup, instant rewrite.
+- [AI Email Generator (Free)](https://www.toolmastervs.co.in/ai-email-generator/): Draft polished job applications, client follow-ups, cold outreach, leave requests, and apology emails in seconds — 100% free with zero signup.
 - [AI Content Detector](https://www.toolmastervs.co.in/?tool=ai-content-detector): Analyze any text for AI-generated writing patterns, burstiness, lexical diversity and common AI clichés locally in your browser.
 - [AI Essay Writer](https://www.toolmastervs.co.in/?tool=ai-essay-writer): Generate structured, multi-paragraph academic or editorial essays with thesis, body arguments and conclusion — 100% free in your browser.
 - [AI Paragraph Rewriter](https://www.toolmastervs.co.in/?tool=ai-paragraph-rewriter): Paraphrase and rewrite paragraphs in Fluency, Simple, Formal, or Concise styles instantly in your browser.
@@ -60,13 +60,11 @@ Category URL: https://www.toolmastervs.co.in/?cat=ai
 - [Plagiarism Self-Check Diff Tool](https://www.toolmastervs.co.in/?tool=plagiarism-self-check-diff-tool): Free online Plagiarism Self-Check Diff Tool for fast, accurate AI writing workflows — runs 100% locally in your browser with complete privacy.
 - [Prompt Template Builder](https://www.toolmastervs.co.in/?tool=prompt-template-builder): Create and export results instantly with this free online Prompt Template Builder. A fast, 100% private AI writing tool with no API limits.
 
-## PDF & Document Tools (53 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=pdf
-
-- [PDF Compressor](https://www.toolmastervs.co.in/?tool=pdf-compressor): Compress PDF files (or convert & compress scanned images to small PDFs) directly in your browser without uploading files.
-- [Image to PDF Converter](https://www.toolmastervs.co.in/?tool=image-to-pdf): Convert any JPG, PNG or WebP image into a crisp A4 or exact-fit PDF document instantly in your browser.
-- [Resume Builder (ATS CV Maker)](https://www.toolmastervs.co.in/?tool=resume-builder): Build a clean, ATS-friendly Resume / CV in seconds with live preview and instant Save-as-PDF printable download.
-- [Invoice Generator (PDF Maker)](https://www.toolmastervs.co.in/?tool=invoice-generator): Create professional multi-currency invoices with automatic Tax/GST/VAT calculation and instant printable PDF export.
+## PDF & Document Tools (55 tools)
+- [PDF Compressor Online Free](https://www.toolmastervs.co.in/pdf-compressor/): Compress PDF files to smaller sizes (under 100KB, 200KB, 1MB) directly in your browser without losing readability. Zero uploads & zero watermarks.
+- [Image to PDF Converter](https://www.toolmastervs.co.in/image-to-pdf/): Convert multiple JPG, PNG, and WebP images into a single clean A4 PDF document online free. Zero uploads, zero watermarks, instant download.
+- [Free ATS Resume Builder](https://www.toolmastervs.co.in/resume-builder/): Build a clean, ATS-friendly resume or CV online for free. Live professional preview, instant Print / Save as PDF export, zero signup or watermark.
+- [Free Invoice Generator (PDF)](https://www.toolmastervs.co.in/invoice-generator/): Generate clean, professional PDF invoices in INR, USD, EUR, GBP, AUD, CAD, CHF & NOK with automatic tax, discount & grand total calculation.
 - [PDF to Word Converter](https://www.toolmastervs.co.in/?tool=pdf-to-word): Extract text from any PDF page-by-page locally in your browser and download an editable Microsoft Word (.doc) document.
 - [Word to PDF Converter](https://www.toolmastervs.co.in/?tool=word-to-pdf): Convert Microsoft Word (.docx) or text documents into clean paginated A4 PDF files directly in your browser.
 - [PDF Merger](https://www.toolmastervs.co.in/?tool=pdf-merger): Combine two or more PDF files into one clean, lossless PDF document locally in your browser.
@@ -75,6 +73,8 @@ Category URL: https://www.toolmastervs.co.in/?cat=pdf
 - [PDF Editor (Annotate, Watermark & Number)](https://www.toolmastervs.co.in/?tool=pdf-editor): Add custom text stamps, headers, footers, diagonal watermarks and automatic page numbers to any PDF locally.
 - [PDF Page Remover](https://www.toolmastervs.co.in/?tool=pdf-page-remover): Delete specific unwanted pages or page ranges from any PDF file losslessly in your browser.
 - [PDF Lock & Unlock](https://www.toolmastervs.co.in/?tool=pdf-lock-unlock): Unlock a password-protected PDF (with your password) or create a flattened read-only protected PDF with optional stamp locally.
+- [Sign PDF Online Free](https://www.toolmastervs.co.in/sign-pdf-online/): Add your drawn, typed, or uploaded signature to any PDF online free. Click to place on any page, add date stamp, download instantly with zero watermark.
+- [PDF to Excel / CSV Converter](https://www.toolmastervs.co.in/pdf-to-excel-converter/): Convert PDF bank statements, invoices, and tables to Excel (.xls) and CSV locally in your browser. Zero uploads, live table preview & instant download.
 - [JPG to PDF Converter](https://www.toolmastervs.co.in/?tool=jpg-to-pdf-converter): Convert accurately with this free online JPG to PDF Converter — fast PDF & document conversion running 100% locally in your browser.
 - [PNG to PDF Converter](https://www.toolmastervs.co.in/?tool=png-to-pdf-converter): Convert accurately with this free online PNG to PDF Converter — fast PDF & document conversion running 100% locally in your browser.
 - [WebP to PDF Converter](https://www.toolmastervs.co.in/?tool=webp-to-pdf-converter): Convert accurately with this free online WebP to PDF Converter — fast PDF & document conversion running 100% locally in your browser.
@@ -111,19 +111,17 @@ Category URL: https://www.toolmastervs.co.in/?cat=pdf
 - [Purchase Order PDF Generator](https://www.toolmastervs.co.in/?tool=purchase-order-pdf-generator): Create and export results instantly with this free online Purchase Order PDF Generator. A fast, 100% private PDF & document tool with no API limits.
 - [Delivery Challan PDF Maker](https://www.toolmastervs.co.in/?tool=delivery-challan-pdf-maker): Create and export results instantly with this free online Delivery Challan PDF Maker. A fast, 100% private PDF & document tool with no API limits.
 - [Payment Receipt PDF Maker](https://www.toolmastervs.co.in/?tool=payment-receipt-pdf-maker): Create and export results instantly with this free online Payment Receipt PDF Maker. A fast, 100% private PDF & document tool with no API limits.
-- [Rent Receipt PDF Generator](https://www.toolmastervs.co.in/?tool=rent-receipt-pdf-generator): Create and export results instantly with this free online Rent Receipt PDF Generator. A fast, 100% private PDF & document tool with no API limits.
+- [Rent Receipt PDF Generator](https://www.toolmastervs.co.in/rent-receipt-pdf-generator/): Generate monthly or quarterly HRA-compliant rent receipts with landlord name, PAN, address, and revenue stamp reminder — download cleanly as PDF.
 - [Salary Payslip PDF Generator](https://www.toolmastervs.co.in/?tool=salary-payslip-pdf-generator): Create and export results instantly with this free online Salary Payslip PDF Generator. A fast, 100% private PDF & document tool with no API limits.
 - [Certificate Maker (PDF/PNG)](https://www.toolmastervs.co.in/?tool=certificate-maker-pdf-to-png): Create and export results instantly with this free online Certificate Maker (PDF/PNG). A fast, 100% private PDF & document tool with no API limits.
 - [Meeting Agenda PDF Builder](https://www.toolmastervs.co.in/?tool=meeting-agenda-pdf-builder): Create and export results instantly with this free online Meeting Agenda PDF Builder. A fast, 100% private PDF & document tool with no API limits.
 - [Packing Slip PDF Generator](https://www.toolmastervs.co.in/?tool=packing-slip-pdf-generator): Create and export results instantly with this free online Packing Slip PDF Generator. A fast, 100% private PDF & document tool with no API limits.
 
-## Image & Photo Tools (55 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=image
-
+## Image & Photo Tools (57 tools)
 - [Image Compressor](https://www.toolmastervs.co.in/?tool=image-compressor): Compress JPG, PNG and WebP images right in your browser with adjustable quality.
-- [Image Compressor to Target KB](https://www.toolmastervs.co.in/?tool=image-compressor-kb): Automatically compress JPG, PNG or WebP images under an exact target size like 50KB, 100KB or 200KB.
+- [Image Compressor to Target KB](https://www.toolmastervs.co.in/image-compressor-kb/): Compress JPG, PNG, and WebP images to an exact KB target (20KB, 50KB, 100KB, 200KB) automatically in your browser. Zero uploads & no quality guesswork.
 - [HEIC to JPG / WebP Converter](https://www.toolmastervs.co.in/?tool=heic-converter): Convert iPhone HEIC / HEIF photos to JPG, WebP or PNG directly in your browser without uploading files.
-- [Background Remover](https://www.toolmastervs.co.in/?tool=background-remover): Remove solid or studio photo backgrounds locally in your browser — export as Transparent PNG or Pure White background.
+- [Background Remover Online Free](https://www.toolmastervs.co.in/background-remover/): Remove image backgrounds instantly to transparent PNG or pure white background for product listings, passports, and signatures. 100% browser-based.
 - [YouTube Thumbnail Resizer](https://www.toolmastervs.co.in/?tool=youtube-thumbnail-resizer): Resize & crop any photo to exact YouTube Thumbnail (1280×720), Shorts (1080×1920), Channel Banner or Meesho 1000×1000 under 2MB.
 - [Image Resizer](https://www.toolmastervs.co.in/?tool=image-resizer): Resize any image to exact pixel dimensions while preserving quality.
 - [Image Cropper](https://www.toolmastervs.co.in/?tool=image-cropper): Crop an image using percentage-based coordinates.
@@ -141,7 +139,9 @@ Category URL: https://www.toolmastervs.co.in/?cat=image
 - [Image Brightness Adjuster](https://www.toolmastervs.co.in/?tool=image-brightness): Adjust the brightness of any image from 0% to 200%.
 - [Photo Collage Maker](https://www.toolmastervs.co.in/?tool=photo-collage-maker): Combine 2 to 6 photos into a clean side-by-side, grid, or vertical strip collage with customizable spacing and background color.
 - [Image to Text OCR](https://www.toolmastervs.co.in/?tool=image-to-text-ocr): Extract editable text from screenshots, scanned documents and photos locally in your browser using client-side OCR.
-- [Passport Photo Maker](https://www.toolmastervs.co.in/?tool=passport-photo-maker): Create exact 300-DPI passport & visa photos (India/EU 35×45mm, US 2×2 in, Canada 50×70mm) plus a ready-to-print 4×6 inch photo sheet.
+- [Passport Photo Maker (4×6 Sheet)](https://www.toolmastervs.co.in/passport-photo-maker/): Create compliant passport and visa photos for India, USA (2×2 in), UK, Schengen & Canada with a printable 300 DPI 4×6 photo sheet. Zero uploads.
+- [Aadhaar Card Masker (Hide First 8 Digits)](https://www.toolmastervs.co.in/aadhaar-card-masker/): Mask the first 8 digits of your Aadhaar card safely in your browser. Zero uploads, optional KYC watermark, drag-and-drop redaction boxes & instant PNG/JPG download.
+- [UPSC / SSC / Banking Photo & Signature Resizer](https://www.toolmastervs.co.in/upsc-ssc-photo-signature-resizer/): Resize exam photos & signatures to exact SSC, UPSC, IBPS, SBI, Railway RRB & NEET/JEE size and KB limits with optional name/date strip. 100% private.
 - [Compress Image to 20KB](https://www.toolmastervs.co.in/?tool=compress-image-to-20kb): Free online Compress Image to 20KB for fast, accurate image & photo workflows — runs 100% locally in your browser with complete privacy.
 - [Compress Image to 50KB](https://www.toolmastervs.co.in/?tool=compress-image-to-50kb): Free online Compress Image to 50KB for fast, accurate image & photo workflows — runs 100% locally in your browser with complete privacy.
 - [Compress Image to 100KB](https://www.toolmastervs.co.in/?tool=compress-image-to-100kb): Free online Compress Image to 100KB for fast, accurate image & photo workflows — runs 100% locally in your browser with complete privacy.
@@ -177,8 +177,6 @@ Category URL: https://www.toolmastervs.co.in/?cat=image
 - [Social Media OG Image Maker (1200x630)](https://www.toolmastervs.co.in/?tool=social-media-og-image-maker-1200x630): Create and export results instantly with this free online Social Media OG Image Maker (1200x630). A fast, 100% private image & photo tool with no API limits.
 
 ## Text & String Tools (48 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=text
-
 - [Word Counter](https://www.toolmastervs.co.in/?tool=word-counter): Count words, characters, sentences and paragraphs with instant reading and speaking time estimates.
 - [Character Counter](https://www.toolmastervs.co.in/?tool=character-counter): Count total characters, characters without spaces, letters, digits, spaces and symbols instantly.
 - [Sentence Counter](https://www.toolmastervs.co.in/?tool=sentence-counter): Count sentences and get average sentence length statistics.
@@ -229,21 +227,19 @@ Category URL: https://www.toolmastervs.co.in/?cat=text
 - [Morse Code Translator](https://www.toolmastervs.co.in/?tool=morse-code-translator): Convert accurately with this free online Morse Code Translator — fast text & string conversion running 100% locally in your browser.
 
 ## Finance & Loan Tools (66 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=calculator
-
 - [Basic Calculator](https://www.toolmastervs.co.in/?tool=basic-calculator): A fast, keyboard-friendly basic calculator for everyday arithmetic.
 - [Scientific Calculator](https://www.toolmastervs.co.in/?tool=scientific-calculator): Advanced calculator with trigonometry, logarithms, powers and factorials.
 - [Age Calculator](https://www.toolmastervs.co.in/?tool=age-calculator): Calculate your exact age in years, months, days, weeks and hours with next birthday countdown.
 - [Percentage Calculator](https://www.toolmastervs.co.in/?tool=percentage-calculator): Calculate percentages, percentage change and "what percent" values.
-- [GST / VAT / MVA Calculator](https://www.toolmastervs.co.in/?tool=gst-calculator): Calculate GST, UK VAT (20%), AU GST (10%), CA HST, Switzerland VAT (8.1%), Norway MVA (25%) or India GST — inclusive or exclusive.
-- [Currency Converter](https://www.toolmastervs.co.in/?tool=currency-converter): Convert between 20 major world currencies (USD, EUR, GBP, CHF, NOK, AUD, CAD, INR & more) instantly offline with custom rate option.
+- [GST / VAT / MVA Calculator](https://www.toolmastervs.co.in/gst-calculator/): Calculate GST inclusive and exclusive prices instantly for India (5%, 12%, 18%, 28%), UK VAT (20%), AU GST (10%), CA HST, CH VAT (8.1%) & NO MVA (25%).
+- [Global Currency Converter](https://www.toolmastervs.co.in/currency-converter/): Convert instantly between 20+ global currencies including USD, INR, EUR, GBP, AUD, CAD, CHF, NOK, JPY, and AED with clear side-by-side rate breakdowns.
 - [Income Tax Calculator (US/UK/AU/CA/IN)](https://www.toolmastervs.co.in/?tool=tax-calculator): Estimate annual income tax, effective tax rate and monthly take-home pay for USA, Australia, Canada, UK and India.
 - [Discount Calculator](https://www.toolmastervs.co.in/?tool=discount-calculator): Find the final price after a discount and see how much you save.
-- [EMI Calculator](https://www.toolmastervs.co.in/?tool=emi-calculator): Calculate monthly EMI, total interest and total payable for a loan.
+- [Loan EMI Calculator](https://www.toolmastervs.co.in/emi-calculator/): Calculate exact monthly loan EMI, total interest payable & total repayment amount for home, car, education, and personal loans instantly.
 - [Loan Calculator](https://www.toolmastervs.co.in/?tool=loan-calculator): Calculate total interest and total repayment for a simple loan.
 - [Profit Calculator](https://www.toolmastervs.co.in/?tool=profit-calculator): Calculate profit amount and profit percentage from cost and selling price.
 - [Loss Calculator](https://www.toolmastervs.co.in/?tool=loss-calculator): Calculate loss amount and loss percentage from cost and selling price.
-- [BMI Calculator (Metric & Imperial)](https://www.toolmastervs.co.in/?tool=bmi-calculator): Calculate your Body Mass Index in Metric (kg/cm) or Imperial (lbs/inches) and see your category.
+- [BMI Calculator (Metric & Imperial)](https://www.toolmastervs.co.in/bmi-calculator/): Calculate your Body Mass Index (BMI) in Metric (kg/cm) or Imperial (lbs/inches) with WHO weight categories and healthy weight range.
 - [Days Between Dates Calculator](https://www.toolmastervs.co.in/?tool=date-difference): Calculate exact days, weekdays (working days), weekends, weeks, months and years between two dates.
 - [Time Calculator](https://www.toolmastervs.co.in/?tool=time-calculator): Add or subtract hours, minutes and seconds from a time value.
 - [Average Calculator](https://www.toolmastervs.co.in/?tool=average-calculator): Calculate the mean, median, mode, sum and range of a list of numbers.
@@ -264,7 +260,7 @@ Category URL: https://www.toolmastervs.co.in/?cat=calculator
 - [APR Calculator](https://www.toolmastervs.co.in/?tool=apr-calculator): Use this free online APR Calculator for instant, accurate finance & loan calculations directly in your browser with zero sign-up.
 - [Simple Interest Calculator](https://www.toolmastervs.co.in/?tool=simple-interest-calculator): Use this free online Simple Interest Calculator for instant, accurate finance & loan calculations directly in your browser with zero sign-up.
 - [Compound Interest Calculator](https://www.toolmastervs.co.in/?tool=compound-interest-calculator): Use this free online Compound Interest Calculator for instant, accurate finance & loan calculations directly in your browser with zero sign-up.
-- [SIP Return Calculator](https://www.toolmastervs.co.in/?tool=sip-return-calculator): Use this free online SIP Return Calculator for instant, accurate finance & loan calculations directly in your browser with zero sign-up.
+- [SIP Return Calculator (Mutual Funds)](https://www.toolmastervs.co.in/sip-return-calculator/): Estimate mutual fund SIP maturity value, total invested amount, and compounding wealth gain over 5, 10, 15, 20+ years with expected annual return rate.
 - [Step-Up SIP Calculator](https://www.toolmastervs.co.in/?tool=step-up-sip-calculator): Use this free online Step-Up SIP Calculator for instant, accurate finance & loan calculations directly in your browser with zero sign-up.
 - [Lumpsum Investment Calculator](https://www.toolmastervs.co.in/?tool=lumpsum-investment-calculator): Use this free online Lumpsum Investment Calculator for instant, accurate finance & loan calculations directly in your browser with zero sign-up.
 - [SWP Withdrawal Calculator](https://www.toolmastervs.co.in/?tool=swp-withdrawal-calculator): Use this free online SWP Withdrawal Calculator for instant, accurate finance & loan calculations directly in your browser with zero sign-up.
@@ -299,8 +295,6 @@ Category URL: https://www.toolmastervs.co.in/?cat=calculator
 - [Rent vs Buy Home Calculator](https://www.toolmastervs.co.in/?tool=rent-vs-buy-home-calculator): Use this free online Rent vs Buy Home Calculator for instant, accurate finance & loan calculations directly in your browser with zero sign-up.
 
 ## Tax & Payroll Tools (50 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=tax
-
 - [India Income Tax Calculator (New vs Old Regime)](https://www.toolmastervs.co.in/?tool=india-income-tax-calculator-new-vs-old-regime): Use this free online India Income Tax Calculator (New vs Old Regime) for instant, accurate tax & payroll calculations directly in your browser with zero sign-up.
 - [US Federal Income Tax Calculator](https://www.toolmastervs.co.in/?tool=us-federal-income-tax-calculator): Use this free online US Federal Income Tax Calculator for instant, accurate tax & payroll calculations directly in your browser with zero sign-up.
 - [UK Income Tax & NI Calculator](https://www.toolmastervs.co.in/?tool=uk-income-tax-and-ni-calculator): Use this free online UK Income Tax & NI Calculator for instant, accurate tax & payroll calculations directly in your browser with zero sign-up.
@@ -315,7 +309,7 @@ Category URL: https://www.toolmastervs.co.in/?cat=tax
 - [EU VAT Calculator](https://www.toolmastervs.co.in/?tool=eu-vat-calculator): Use this free online EU VAT Calculator for instant, accurate tax & payroll calculations directly in your browser with zero sign-up.
 - [US Sales Tax Calculator](https://www.toolmastervs.co.in/?tool=us-sales-tax-calculator): Use this free online US Sales Tax Calculator for instant, accurate tax & payroll calculations directly in your browser with zero sign-up.
 - [Reverse GST/VAT Calculator](https://www.toolmastervs.co.in/?tool=reverse-gst-to-vat-calculator): Use this free online Reverse GST/VAT Calculator for instant, accurate tax & payroll calculations directly in your browser with zero sign-up.
-- [HRA Exemption Calculator](https://www.toolmastervs.co.in/?tool=hra-exemption-calculator): Use this free online HRA Exemption Calculator for instant, accurate tax & payroll calculations directly in your browser with zero sign-up.
+- [HRA Exemption Calculator (India)](https://www.toolmastervs.co.in/hra-exemption-calculator/): Calculate exact House Rent Allowance (HRA) tax exemption under Section 10(13A) for Metro (50%) and Non-Metro (40%) cities in India with clear breakdown.
 - [Gratuity Calculator (India)](https://www.toolmastervs.co.in/?tool=gratuity-calculator-india): Use this free online Gratuity Calculator (India) for instant, accurate tax & payroll calculations directly in your browser with zero sign-up.
 - [In-Hand Salary Calculator (CTC to Net)](https://www.toolmastervs.co.in/?tool=in-hand-salary-calculator-ctc-to-net): Use this free online In-Hand Salary Calculator (CTC to Net) for instant, accurate tax & payroll calculations directly in your browser with zero sign-up.
 - [Hourly to Annual Salary Converter](https://www.toolmastervs.co.in/?tool=hourly-to-annual-salary-converter): Convert accurately with this free online Hourly to Annual Salary Converter — fast tax & payroll conversion running 100% locally in your browser.
@@ -353,8 +347,6 @@ Category URL: https://www.toolmastervs.co.in/?cat=tax
 - [Canada RRSP Tax Savings Calculator](https://www.toolmastervs.co.in/?tool=canada-rrsp-tax-savings-calculator): Use this free online Canada RRSP Tax Savings Calculator for instant, accurate tax & payroll calculations directly in your browser with zero sign-up.
 
 ## Currency & Crypto Tools (49 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=crypto
-
 - [USD to INR Converter](https://www.toolmastervs.co.in/?tool=usd-to-inr-converter): Convert accurately with this free online USD to INR Converter — fast currency & crypto conversion running 100% locally in your browser.
 - [INR to USD Converter](https://www.toolmastervs.co.in/?tool=inr-to-usd-converter): Convert accurately with this free online INR to USD Converter — fast currency & crypto conversion running 100% locally in your browser.
 - [EUR to USD Converter](https://www.toolmastervs.co.in/?tool=eur-to-usd-converter): Convert accurately with this free online EUR to USD Converter — fast currency & crypto conversion running 100% locally in your browser.
@@ -406,12 +398,10 @@ Category URL: https://www.toolmastervs.co.in/?cat=crypto
 - [Arbitrage Spread Calculator](https://www.toolmastervs.co.in/?tool=arbitrage-spread-calculator): Use this free online Arbitrage Spread Calculator for instant, accurate currency & crypto calculations directly in your browser with zero sign-up.
 
 ## Business & E-Commerce Tools (48 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=payment
-
 - [UPI Payment Link & QR Generator](https://www.toolmastervs.co.in/?tool=upi-payment-link): Generate a UPI payment link and QR code for any UPI ID. Works with Google Pay, PhonePe, Paytm, BHIM and all UPI apps.
 - [Meesho Seller Profit & Margin Calculator](https://www.toolmastervs.co.in/?tool=meesho-seller-calculator): Calculate exact Meesho 0% commission selling price, GST, packaging, RTO return buffer, net profit per order & monthly income.
 - [Markup vs Margin Converter](https://www.toolmastervs.co.in/?tool=markup-vs-margin-converter): Convert accurately with this free online Markup vs Margin Converter — fast business & e-commerce conversion running 100% locally in your browser.
-- [Break-Even Point Calculator](https://www.toolmastervs.co.in/?tool=break-even-point-calculator): Use this free online Break-Even Point Calculator for instant, accurate business & e-commerce calculations directly in your browser with zero sign-up.
+- [Break-Even Point Calculator](https://www.toolmastervs.co.in/break-even-point-calculator/): Calculate break-even units, break-even sales revenue & contribution margin per unit instantly with fixed/variable cost examples & formula.
 - [Amazon FBA Profit Calculator](https://www.toolmastervs.co.in/?tool=amazon-fba-profit-calculator): Use this free online Amazon FBA Profit Calculator for instant, accurate business & e-commerce calculations directly in your browser with zero sign-up.
 - [Flipkart Seller Profit Calculator](https://www.toolmastervs.co.in/?tool=flipkart-seller-profit-calculator): Use this free online Flipkart Seller Profit Calculator for instant, accurate business & e-commerce calculations directly in your browser with zero sign-up.
 - [Shopify Store Profit Calculator](https://www.toolmastervs.co.in/?tool=shopify-store-profit-calculator): Use this free online Shopify Store Profit Calculator for instant, accurate business & e-commerce calculations directly in your browser with zero sign-up.
@@ -438,7 +428,7 @@ Category URL: https://www.toolmastervs.co.in/?cat=payment
 - [Packaging Box Cost Calculator](https://www.toolmastervs.co.in/?tool=packaging-box-cost-calculator): Use this free online Packaging Box Cost Calculator for instant, accurate business & e-commerce calculations directly in your browser with zero sign-up.
 - [Startup Runway & Burn Rate Calculator](https://www.toolmastervs.co.in/?tool=startup-runway-and-burn-rate-calculator): Use this free online Startup Runway & Burn Rate Calculator for instant, accurate business & e-commerce calculations directly in your browser with zero sign-up.
 - [Equity Dilution Calculator](https://www.toolmastervs.co.in/?tool=equity-dilution-calculator): Use this free online Equity Dilution Calculator for instant, accurate business & e-commerce calculations directly in your browser with zero sign-up.
-- [Pre-Money & Post-Money Valuation Calculator](https://www.toolmastervs.co.in/?tool=pre-money-and-post-money-valuation-calculator): Use this free online Pre-Money & Post-Money Valuation Calculator for instant, accurate business & e-commerce calculations directly in your browser with zero sign-up.
+- [Pre-Money & Post-Money Valuation Calculator](https://www.toolmastervs.co.in/pre-money-and-post-money-valuation-calculator/): Calculate startup pre-money valuation, post-money valuation & investor equity dilution percentage instantly with VC fundraising examples & formula.
 - [Employee Cost-to-Company Planner](https://www.toolmastervs.co.in/?tool=employee-cost-to-company-planner): Use this free online Employee Cost-to-Company Planner for instant, accurate business & e-commerce calculations directly in your browser with zero sign-up.
 - [Meeting Cost Calculator](https://www.toolmastervs.co.in/?tool=meeting-cost-calculator): Use this free online Meeting Cost Calculator for instant, accurate business & e-commerce calculations directly in your browser with zero sign-up.
 - [Billable Hours Tracker & Calculator](https://www.toolmastervs.co.in/?tool=billable-hours-tracker-and-calculator): Use this free online Billable Hours Tracker & Calculator for instant, accurate business & e-commerce calculations directly in your browser with zero sign-up.
@@ -458,8 +448,6 @@ Category URL: https://www.toolmastervs.co.in/?cat=payment
 - [SLA Uptime Downtime Calculator](https://www.toolmastervs.co.in/?tool=sla-uptime-downtime-calculator): Use this free online SLA Uptime Downtime Calculator for instant, accurate business & e-commerce calculations directly in your browser with zero sign-up.
 
 ## SEO & Marketing Tools (58 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=seo
-
 - [SEO Meta Tag Generator](https://www.toolmastervs.co.in/?tool=meta-tag-generator): Generate complete Google-ready SEO HTML meta tags, Open Graph, Twitter Card & canonical tags in one click.
 - [Meta Description Checker](https://www.toolmastervs.co.in/?tool=meta-description-checker): Check the length and quality of your meta description for SEO.
 - [Keyword Density Checker](https://www.toolmastervs.co.in/?tool=keyword-density): Analyse keyword frequency and density in your content.
@@ -520,8 +508,6 @@ Category URL: https://www.toolmastervs.co.in/?cat=seo
 - [AdSense Approval Readiness Checklist Tool](https://www.toolmastervs.co.in/?tool=adsense-approval-readiness-checklist-tool): Free online AdSense Approval Readiness Checklist Tool for fast, accurate SEO & marketing workflows — runs 100% locally in your browser with complete privacy.
 
 ## Social Media & YouTube Tools (54 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=social
-
 - [Social Media Caption Generator](https://www.toolmastervs.co.in/?tool=social-caption-generator): Generate engaging captions, viral hooks, CTAs and hashtags for Instagram, TikTok, YouTube Shorts, LinkedIn and X.
 - [Instagram Caption Generator](https://www.toolmastervs.co.in/?tool=instagram-caption): Generate catchy Instagram caption ideas for your post topic.
 - [Instagram Hashtag Generator](https://www.toolmastervs.co.in/?tool=instagram-hashtag): Generate Instagram hashtags tailored to your niche.
@@ -545,7 +531,7 @@ Category URL: https://www.toolmastervs.co.in/?cat=social
 - [YouTube Playlist Watch Time Calculator](https://www.toolmastervs.co.in/?tool=youtube-playlist-watch-time-calculator): Use this free online YouTube Playlist Watch Time Calculator for instant, accurate social media calculations directly in your browser with zero sign-up.
 - [YouTube Script Teleprompter (Browser)](https://www.toolmastervs.co.in/?tool=youtube-script-teleprompter-browser): Free online YouTube Script Teleprompter (Browser) for fast, accurate social media workflows — runs 100% locally in your browser with complete privacy.
 - [Instagram Carousel Image Splitter](https://www.toolmastervs.co.in/?tool=instagram-carousel-image-splitter): Process files and data privately with this free online Instagram Carousel Image Splitter. Fast client-side social media utility with zero server uploads.
-- [Instagram 3x3 Profile Grid Splitter](https://www.toolmastervs.co.in/?tool=instagram-3x3-profile-grid-splitter): Process files and data privately with this free online Instagram 3x3 Profile Grid Splitter. Fast client-side social media utility with zero server uploads.
+- [Instagram 3×3 Grid Splitter](https://www.toolmastervs.co.in/instagram-3x3-profile-grid-splitter/): Split any wide or square image into a seamless 3×3, 3×2, or 3×1 Instagram profile grid puzzle. Numbered upload order & instant PNG download.
 - [Instagram Engagement Rate Calculator](https://www.toolmastervs.co.in/?tool=instagram-engagement-rate-calculator): Use this free online Instagram Engagement Rate Calculator for instant, accurate social media calculations directly in your browser with zero sign-up.
 - [Instagram Reels Safe Zone Overlay](https://www.toolmastervs.co.in/?tool=instagram-reels-safe-zone-overlay): Free online Instagram Reels Safe Zone Overlay for fast, accurate social media workflows — runs 100% locally in your browser with complete privacy.
 - [TikTok Engagement & Earnings Estimator](https://www.toolmastervs.co.in/?tool=tiktok-engagement-and-earnings-estimator): Use this free online TikTok Engagement & Earnings Estimator for instant, accurate social media calculations directly in your browser with zero sign-up.
@@ -578,9 +564,7 @@ Category URL: https://www.toolmastervs.co.in/?cat=social
 - [Extract @Mentions from Text](https://www.toolmastervs.co.in/?tool=extract-mentions-from-text): Free online Extract @Mentions from Text for fast, accurate social media workflows — runs 100% locally in your browser with complete privacy.
 
 ## Developer Tools (54 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=dev
-
-- [JSON Formatter](https://www.toolmastervs.co.in/?tool=json-formatter): Format, indent and beautify JSON with configurable spacing locally in your browser.
+- [JSON Formatter & Validator](https://www.toolmastervs.co.in/json-formatter/): Format, prettify, validate, and minify JSON payloads with exact syntax error line messages directly in your browser. 100% private — safe for API tokens.
 - [JSON Validator](https://www.toolmastervs.co.in/?tool=json-validator): Validate JSON syntax and spot formatting errors instantly.
 - [JSON Diff Checker](https://www.toolmastervs.co.in/?tool=json-diff): Compare two JSON objects or arrays and highlight added, removed and changed keys instantly.
 - [JWT Decoder](https://www.toolmastervs.co.in/?tool=jwt-decoder): Decode and inspect JSON Web Tokens (JWT) header, payload and expiration locally without sending tokens to any server.
@@ -636,8 +620,6 @@ Category URL: https://www.toolmastervs.co.in/?cat=dev
 - [Mock JSON User Data Generator](https://www.toolmastervs.co.in/?tool=mock-json-user-data-generator): Create and export results instantly with this free online Mock JSON User Data Generator. A fast, 100% private developer tool with no API limits.
 
 ## CSS & Design Tools (50 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=design
-
 - [CSS Gradient Generator (Linear & Radial)](https://www.toolmastervs.co.in/?tool=css-gradient-generator-linear-and-radial): Create and export results instantly with this free online CSS Gradient Generator (Linear & Radial). A fast, 100% private CSS & design tool with no API limits.
 - [CSS Box Shadow Generator](https://www.toolmastervs.co.in/?tool=css-box-shadow-generator): Create and export results instantly with this free online CSS Box Shadow Generator. A fast, 100% private CSS & design tool with no API limits.
 - [CSS Text Shadow Generator](https://www.toolmastervs.co.in/?tool=css-text-shadow-generator): Create and export results instantly with this free online CSS Text Shadow Generator. A fast, 100% private CSS & design tool with no API limits.
@@ -690,8 +672,6 @@ Category URL: https://www.toolmastervs.co.in/?cat=design
 - [Tailwind Arbitrary Value Converter](https://www.toolmastervs.co.in/?tool=tailwind-arbitrary-value-converter): Convert accurately with this free online Tailwind Arbitrary Value Converter — fast CSS & design conversion running 100% locally in your browser.
 
 ## Security & QR Tools (54 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=security
-
 - [Strong Password Generator](https://www.toolmastervs.co.in/?tool=password-generator): Generate cryptographically strong, random passwords with custom character sets and entropy score.
 - [Password Strength Checker](https://www.toolmastervs.co.in/?tool=password-strength): Analyse a password and get a strength score with suggestions.
 - [Random Number Generator](https://www.toolmastervs.co.in/?tool=random-number): Generate random numbers within any range.
@@ -748,11 +728,9 @@ Category URL: https://www.toolmastervs.co.in/?cat=security
 - [External Link rel='noopener' Fixer](https://www.toolmastervs.co.in/?tool=external-link-rel-noopener-fixer): Free online External Link rel='noopener' Fixer for fast, accurate security & QR workflows — runs 100% locally in your browser with complete privacy.
 
 ## Unit Converter Tools (58 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=unit
-
 - [Imperial ↔ Metric Converter](https://www.toolmastervs.co.in/?tool=imperial-metric-converter): All-in-one US Imperial and Metric converter for miles, feet, inches, pounds, ounces, gallons and Fahrenheit.
-- [KG to Pounds (lbs) Converter](https://www.toolmastervs.co.in/?tool=kg-to-lbs): Convert kilograms (kg) to US/UK pounds (lbs) and ounces accurately.
-- [Pounds (lbs) to KG Converter](https://www.toolmastervs.co.in/?tool=lbs-to-kg): Convert US/UK pounds (lbs) to kilograms (kg) accurately.
+- [Kg to Lbs Converter (Kilograms to Pounds)](https://www.toolmastervs.co.in/kg-to-lbs/): Convert kilograms (kg) to pounds (lbs) instantly (1 kg = 2.20462 lbs). Includes kg to lbs weight chart, exact formula & gym/body examples.
+- [Lbs to Kg Converter (Pounds to Kilograms)](https://www.toolmastervs.co.in/lbs-to-kg/): Convert pounds (lbs) to kilograms (kg) accurately (1 lb = 0.45359237 kg). Includes lbs to kg chart, formula & 100/150/200 lbs examples.
 - [Ounces (oz) to Grams Converter](https://www.toolmastervs.co.in/?tool=oz-to-grams): Convert US ounces (oz) to grams (g) for cooking and shipping.
 - [Grams to Ounces (oz) Converter](https://www.toolmastervs.co.in/?tool=grams-to-oz): Convert grams (g) to US ounces (oz) accurately.
 - [Gallons (US) to Liters Converter](https://www.toolmastervs.co.in/?tool=gallons-to-liters): Convert US liquid gallons to liters instantly.
@@ -810,8 +788,6 @@ Category URL: https://www.toolmastervs.co.in/?cat=unit
 - [Roman Numeral Converter](https://www.toolmastervs.co.in/?tool=roman-numeral-converter): Convert accurately with this free online Roman Numeral Converter — fast unit conversion conversion running 100% locally in your browser.
 
 ## Date, Time & Data Tools (46 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=datetime
-
 - [Add / Subtract Days to Date Calculator](https://www.toolmastervs.co.in/?tool=add-to-subtract-days-to-date-calculator): Use this free online Add / Subtract Days to Date Calculator for instant, accurate date & time calculations directly in your browser with zero sign-up.
 - [Business / Working Days Calculator](https://www.toolmastervs.co.in/?tool=business-to-working-days-calculator): Use this free online Business / Working Days Calculator for instant, accurate date & time calculations directly in your browser with zero sign-up.
 - [Day of the Week Finder](https://www.toolmastervs.co.in/?tool=day-of-the-week-finder): Free online Day of the Week Finder for fast, accurate date & time workflows — runs 100% locally in your browser with complete privacy.
@@ -860,8 +836,6 @@ Category URL: https://www.toolmastervs.co.in/?cat=datetime
 - [Calendar Monthly Blank Printable PDF Maker](https://www.toolmastervs.co.in/?tool=calendar-monthly-blank-printable-pdf-maker): Create and export results instantly with this free online Calendar Monthly Blank Printable PDF Maker. A fast, 100% private date & time tool with no API limits.
 
 ## Math & Statistics Tools (47 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=math
-
 - [Percentage Increase & Decrease Calculator](https://www.toolmastervs.co.in/?tool=percentage-increase-and-decrease-calculator): Use this free online Percentage Increase & Decrease Calculator for instant, accurate math & statistics calculations directly in your browser with zero sign-up.
 - [Percentage Difference Calculator](https://www.toolmastervs.co.in/?tool=percentage-difference-calculator): Use this free online Percentage Difference Calculator for instant, accurate math & statistics calculations directly in your browser with zero sign-up.
 - [Fraction Calculator](https://www.toolmastervs.co.in/?tool=fraction-calculator): Use this free online Fraction Calculator for instant, accurate math & statistics calculations directly in your browser with zero sign-up.
@@ -889,7 +863,7 @@ Category URL: https://www.toolmastervs.co.in/?cat=math
 - [Square Root & Nth Root Calculator](https://www.toolmastervs.co.in/?tool=square-root-and-nth-root-calculator): Use this free online Square Root & Nth Root Calculator for instant, accurate math & statistics calculations directly in your browser with zero sign-up.
 - [Logarithm Calculator (log, ln, custom base)](https://www.toolmastervs.co.in/?tool=logarithm-calculator-log-ln-custom-base): Use this free online Logarithm Calculator (log, ln, custom base) for instant, accurate math & statistics calculations directly in your browser with zero sign-up.
 - [Factorial (n!) Calculator](https://www.toolmastervs.co.in/?tool=factorial-n-calculator): Use this free online Factorial (n!) Calculator for instant, accurate math & statistics calculations directly in your browser with zero sign-up.
-- [Prime Number Checker](https://www.toolmastervs.co.in/?tool=prime-number-checker): Inspect, test, and verify results instantly using this free online Prime Number Checker — private math & statistics analysis right in your browser.
+- [Prime Number Checker](https://www.toolmastervs.co.in/prime-number-checker/): Check instantly if any integer is prime or composite. Shows smallest divisor, primality proof, worked examples & 1–100 prime numbers list.
 - [Prime Factorization Calculator](https://www.toolmastervs.co.in/?tool=prime-factorization-calculator): Use this free online Prime Factorization Calculator for instant, accurate math & statistics calculations directly in your browser with zero sign-up.
 - [GCF / GCD (Greatest Common Divisor) Calculator](https://www.toolmastervs.co.in/?tool=gcf-to-gcd-greatest-common-divisor-calculator): Use this free online GCF / GCD (Greatest Common Divisor) Calculator for instant, accurate math & statistics calculations directly in your browser with zero sign-up.
 - [LCM (Least Common Multiple) Calculator](https://www.toolmastervs.co.in/?tool=lcm-least-common-multiple-calculator): Use this free online LCM (Least Common Multiple) Calculator for instant, accurate math & statistics calculations directly in your browser with zero sign-up.
@@ -911,8 +885,6 @@ Category URL: https://www.toolmastervs.co.in/?cat=math
 - [Truth Table Generator (Boolean Logic)](https://www.toolmastervs.co.in/?tool=truth-table-generator-boolean-logic): Create and export results instantly with this free online Truth Table Generator (Boolean Logic). A fast, 100% private math & statistics tool with no API limits.
 
 ## Construction & Home Tools (50 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=construction
-
 - [Concrete Volume & Bag Estimator](https://www.toolmastervs.co.in/?tool=concrete-volume-and-bag-estimator): Use this free online Concrete Volume & Bag Estimator for instant, accurate construction & home calculations directly in your browser with zero sign-up.
 - [Cement, Sand & Aggregate Ratio Calculator](https://www.toolmastervs.co.in/?tool=cement-sand-and-aggregate-ratio-calculator): Use this free online Cement, Sand & Aggregate Ratio Calculator for instant, accurate construction & home calculations directly in your browser with zero sign-up.
 - [Brick & Mortar Wall Calculator](https://www.toolmastervs.co.in/?tool=brick-and-mortar-wall-calculator): Use this free online Brick & Mortar Wall Calculator for instant, accurate construction & home calculations directly in your browser with zero sign-up.
@@ -965,9 +937,7 @@ Category URL: https://www.toolmastervs.co.in/?cat=construction
 - [Home Renovation Budget Estimator](https://www.toolmastervs.co.in/?tool=home-renovation-budget-estimator): Use this free online Home Renovation Budget Estimator for instant, accurate construction & home calculations directly in your browser with zero sign-up.
 
 ## Health & Fitness Tools (49 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=health
-
-- [BMR (Basal Metabolic Rate) Calculator](https://www.toolmastervs.co.in/?tool=bmr-basal-metabolic-rate-calculator): Use this free online BMR (Basal Metabolic Rate) Calculator for instant, accurate health & fitness calculations directly in your browser with zero sign-up.
+- [BMR Calculator (Mifflin-St Jeor)](https://www.toolmastervs.co.in/bmr-basal-metabolic-rate-calculator/): Calculate your Basal Metabolic Rate (BMR) and Total Daily Energy Expenditure (TDEE) accurately using the Mifflin-St Jeor formula for weight loss or gain.
 - [TDEE (Daily Calorie Expenditure) Calculator](https://www.toolmastervs.co.in/?tool=tdee-daily-calorie-expenditure-calculator): Use this free online TDEE (Daily Calorie Expenditure) Calculator for instant, accurate health & fitness calculations directly in your browser with zero sign-up.
 - [Calorie Deficit Weight Loss Calculator](https://www.toolmastervs.co.in/?tool=calorie-deficit-weight-loss-calculator): Use this free online Calorie Deficit Weight Loss Calculator for instant, accurate health & fitness calculations directly in your browser with zero sign-up.
 - [Weight Gain & Lean Bulk Calorie Calculator](https://www.toolmastervs.co.in/?tool=weight-gain-and-lean-bulk-calorie-calculator): Use this free online Weight Gain & Lean Bulk Calorie Calculator for instant, accurate health & fitness calculations directly in your browser with zero sign-up.
@@ -1018,16 +988,14 @@ Category URL: https://www.toolmastervs.co.in/?cat=health
 - [Habit Tracker 30-Day Printable PDF Grid](https://www.toolmastervs.co.in/?tool=habit-tracker-30-day-printable-pdf-grid): Free online Habit Tracker 30-Day Printable PDF Grid for fast, accurate health & fitness workflows — runs 100% locally in your browser with complete privacy.
 
 ## Education & Student Tools (50 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=education
-
-- [CGPA to Percentage Calculator (India)](https://www.toolmastervs.co.in/?tool=cgpa-to-percentage-calculator-india): Use this free online CGPA to Percentage Calculator (India) for instant, accurate education & study calculations directly in your browser with zero sign-up.
+- [CGPA to Percentage Calculator (India)](https://www.toolmastervs.co.in/cgpa-to-percentage-calculator-india/): Convert CGPA to percentage instantly using official Indian formulas: CBSE (×9.5), VTU, Anna University, Mumbai University, AKTU & 4.0 GPA scale.
 - [Percentage to CGPA Converter](https://www.toolmastervs.co.in/?tool=percentage-to-cgpa-converter): Convert accurately with this free online Percentage to CGPA Converter — fast education & study conversion running 100% locally in your browser.
 - [SGPA Semester Calculator](https://www.toolmastervs.co.in/?tool=sgpa-semester-calculator): Use this free online SGPA Semester Calculator for instant, accurate education & study calculations directly in your browser with zero sign-up.
 - [US 4.0 Scale GPA Calculator](https://www.toolmastervs.co.in/?tool=us-4-0-scale-gpa-calculator): Use this free online US 4.0 Scale GPA Calculator for instant, accurate education & study calculations directly in your browser with zero sign-up.
 - [Cumulative GPA Target Calculator](https://www.toolmastervs.co.in/?tool=cumulative-gpa-target-calculator): Use this free online Cumulative GPA Target Calculator for instant, accurate education & study calculations directly in your browser with zero sign-up.
 - [Final Exam Grade Needed Calculator](https://www.toolmastervs.co.in/?tool=final-exam-grade-needed-calculator): Use this free online Final Exam Grade Needed Calculator for instant, accurate education & study calculations directly in your browser with zero sign-up.
 - [Weighted Course Grade Calculator](https://www.toolmastervs.co.in/?tool=weighted-course-grade-calculator): Use this free online Weighted Course Grade Calculator for instant, accurate education & study calculations directly in your browser with zero sign-up.
-- [College Attendance Percentage Calculator (75% Rule)](https://www.toolmastervs.co.in/?tool=college-attendance-percentage-calculator-75-percent-rule): Use this free online College Attendance Percentage Calculator (75% Rule) for instant, accurate education & study calculations directly in your browser with zero sign-up.
+- [College Attendance Calculator (75% Rule)](https://www.toolmastervs.co.in/college-attendance-percentage-calculator-75-percent-rule/): Calculate your exact attendance percentage and find how many classes you must attend to hit 75% (or how many lectures you can safely miss).
 - [Exam Marks Percentage & Grade Calculator](https://www.toolmastervs.co.in/?tool=exam-marks-percentage-and-grade-calculator): Use this free online Exam Marks Percentage & Grade Calculator for instant, accurate education & study calculations directly in your browser with zero sign-up.
 - [Negative Marking Score Calculator](https://www.toolmastervs.co.in/?tool=negative-marking-score-calculator): Use this free online Negative Marking Score Calculator for instant, accurate education & study calculations directly in your browser with zero sign-up.
 - [Percentile Rank Calculator](https://www.toolmastervs.co.in/?tool=percentile-rank-calculator): Use this free online Percentile Rank Calculator for instant, accurate education & study calculations directly in your browser with zero sign-up.
@@ -1072,8 +1040,6 @@ Category URL: https://www.toolmastervs.co.in/?cat=education
 - [Australian PR Points Rough Estimator](https://www.toolmastervs.co.in/?tool=australian-pr-points-rough-estimator): Use this free online Australian PR Points Rough Estimator for instant, accurate education & study calculations directly in your browser with zero sign-up.
 
 ## Audio, Video, Legal & Everyday (50 tools)
-Category URL: https://www.toolmastervs.co.in/?cat=lifestyle
-
 - [Browser Voice Recorder (WAV/WebM)](https://www.toolmastervs.co.in/?tool=browser-voice-recorder-wav-to-webm): Free online Browser Voice Recorder (WAV/WebM) for fast, accurate everyday utility workflows — runs 100% locally in your browser with complete privacy.
 - [Microphone & Speaker Test Tool](https://www.toolmastervs.co.in/?tool=microphone-and-speaker-test-tool): Free online Microphone & Speaker Test Tool for fast, accurate everyday utility workflows — runs 100% locally in your browser with complete privacy.
 - [Webcam Test & Snapshot Tool](https://www.toolmastervs.co.in/?tool=webcam-test-and-snapshot-tool): Free online Webcam Test & Snapshot Tool for fast, accurate everyday utility workflows — runs 100% locally in your browser with complete privacy.
