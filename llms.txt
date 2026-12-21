@@ -1,111 +1,138 @@
 # ToolMasterVS
 
-> ToolMasterVS (https://www.toolmastervs.co.in/) is a free, privacy-first web platform offering 1047 verified, zero-duplicate browser-based online tools across 20 categories — including AI writing assistants, PDF & image editors, finance/GST/VAT/income tax calculators, SEO & marketing generators, and developer utilities. Every tool executes 100% client-side in HTML5/JavaScript with zero server uploads, zero watermarks, zero API keys, and zero registration.
+> ToolMasterVS (https://www.toolmastervs.co.in/) is a free, privacy-first web platform offering 1,047 verified, zero-duplicate browser-based online tools across 20 categories — including AI writing assistants, PDF & image editors, India & global e-commerce seller calculators (Meesho, Flipkart, eBay, RTO), statistics & construction estimators, SEO generators, and developer utilities. Every tool runs 100% client-side with zero uploads, zero watermarks, and zero registration.
 
 ## Key Platform Facts
+- Updated: 2026-12-21
 - Canonical URL: https://www.toolmastervs.co.in/
-- Total Verified Unique Tools: 1047 across 20 categories
-- Pricing: 100% Free Forever (no paywalls, no sign-up, no daily credit limits)
-- Privacy Model: 100% Client-Side Processing (files, PDFs, images, text, and calculations never leave the user device)
-- Geographic & Regional Coverage: India (INR, GST, Meesho Seller, UPI QR, Income Tax, Passport 35x45mm), USA (USD, US Income Tax, US Passport 2x2in), UK (GBP, VAT 20%), Australia (AUD, GST 10%), Canada (CAD, GST/HST), Switzerland (CHF, VAT 8.1%), Norway (NOK, MVA 25%), and Global users
+- Total Verified Unique Tools: 1,047 across 20 categories
+- Pre-Rendered Static SEO Pages: ALL 1,047 tools have clean static HTML URLs (/<slug>/) with .geo-summary, tables & FAQPage schema
+- Pricing: 100% Free Forever (no paywalls, no sign-up, no API limits)
+- Privacy Model: 100% Client-Side Processing (files and data never leave the device)
 - Contact: vsindiapanel@gmail.com
-- Complete 1047-Tool Catalog for LLMs: https://www.toolmastervs.co.in/llms-full.txt
-- XML Sitemap (1,077 URLs): https://www.toolmastervs.co.in/sitemap.xml
+- Full 1,047-Tool Directory: https://www.toolmastervs.co.in/llms-full.txt
+- XML Sitemap (1077 URLs — 0 ?tool= URLs): https://www.toolmastervs.co.in/sitemap.xml
 
-## Priority Static HTML Tool Pages (India & Global High-Demand)
-- [Prime Number Checker](https://www.toolmastervs.co.in/prime-number-checker/): Check instantly if any integer is prime or composite. Shows smallest divisor, primality proof, worked examples & 1–100 prime numbers list.
-- [Break-Even Point Calculator](https://www.toolmastervs.co.in/break-even-point-calculator/): Calculate break-even units, break-even sales revenue & contribution margin per unit instantly with fixed/variable cost examples & formula.
-- [Pre-Money & Post-Money Valuation Calculator](https://www.toolmastervs.co.in/pre-money-and-post-money-valuation-calculator/): Calculate startup pre-money valuation, post-money valuation & investor equity dilution percentage instantly with VC fundraising examples & formula.
-- [Lbs to Kg Converter (Pounds to Kilograms)](https://www.toolmastervs.co.in/lbs-to-kg/): Convert pounds (lbs) to kilograms (kg) accurately (1 lb = 0.45359237 kg). Includes lbs to kg chart, formula & 100/150/200 lbs examples.
-- [Kg to Lbs Converter (Kilograms to Pounds)](https://www.toolmastervs.co.in/kg-to-lbs/): Convert kilograms (kg) to pounds (lbs) instantly (1 kg = 2.20462 lbs). Includes kg to lbs weight chart, exact formula & gym/body examples.
-- [Aadhaar Card Masker (Hide First 8 Digits)](https://www.toolmastervs.co.in/aadhaar-card-masker/): Mask the first 8 digits of your Aadhaar card safely in your browser. Zero uploads, optional KYC watermark, drag-and-drop redaction boxes & instant PNG/JPG download.
+## Highest-Demand Verified Tool Pages (Direct AI & Search Citations)
+- [AI Paragraph Rewriter](https://www.toolmastervs.co.in/ai-paragraph-rewriter/): Rewrite and paraphrase paragraphs free in Fluency, Simple, Formal, or Concise styles. Zero API limits, zero sign-up, instant browser-based paraphrasing.
+- [Background Remover Online Free](https://www.toolmastervs.co.in/background-remover/): Remove image backgrounds instantly to transparent PNG or pure white background for product listings, passports, and signatures. 100% browser-based.
+- [AI Humanizer (Free, No API)](https://www.toolmastervs.co.in/ai-humanizer/): Transform stiff, robotic AI drafts into clear, natural, human-sounding writing locally in your browser. Zero API limits, zero signup, instant rewrite.
+- [SEO Meta Tag Generator](https://www.toolmastervs.co.in/meta-tag-generator/): Generate copy-paste HTML meta tags (title, description, canonical, Open Graph & Twitter Card) with live length checks. 100% free SEO generator.
+- [Prime Number Checker](https://www.toolmastervs.co.in/prime-number-checker/): Instantly check if any number is prime or composite (with smallest divisor, √n proof & all 25 primes from 1–100). Free, fast, zero ads blocking results.
+- [Churn Rate Calculator](https://www.toolmastervs.co.in/churn-rate-calculator/): Calculate customer churn rate, retention rate & annualized churn from start and lost customers. Includes formula, SaaS examples & industry benchmarks.
+- [Flipkart Seller Profit Calculator](https://www.toolmastervs.co.in/flipkart-seller-profit-calculator/): Calculate exact Flipkart net bank payout, commission, fixed & collection fees, shipping, GST, packaging & profit margin per order for Indian sellers.
+- [Meesho Seller Profit & Margin Calculator](https://www.toolmastervs.co.in/meesho-seller-calculator/): Calculate real Meesho net profit per order after GST, packaging, shipping & COD RTO return buffer. Free calculator built for Indian sellers.
+- [E-Commerce RTO Loss Calculator](https://www.toolmastervs.co.in/e-commerce-rto-loss-calculator/): Calculate exact monthly profit loss from COD Return-to-Origin (RTO) orders across forward shipping, reverse shipping, packaging & damaged inventory.
+- [eBay Seller Fee Calculator](https://www.toolmastervs.co.in/ebay-seller-fee-calculator/): Calculate exact eBay final value fees, per-order fixed fee, promoted listing ad fee, shipping & net profit margin instantly before listing.
+- [Startup Runway & Burn Rate Calculator](https://www.toolmastervs.co.in/startup-runway-and-burn-rate-calculator/): Calculate monthly net burn rate, cash runway in months & estimated cash-out date from cash balance, monthly expenses & revenue. Free founder tool.
+- [Break-Even Point Calculator](https://www.toolmastervs.co.in/break-even-point-calculator/): Find exact break-even units, break-even sales & contribution margin from fixed cost, variable cost & price. Includes formula & worked examples.
+- [301 Redirect Rule Generator (.htaccess / Cloudflare)](https://www.toolmastervs.co.in/301-redirect-rule-generator-htaccess-to-cloudflare/): Generate clean SEO-safe 301 permanent redirect rules for Apache .htaccess, Nginx, Netlify _redirects & Cloudflare Pages instantly in your browser.
+- [Standard Deviation & Variance Calculator](https://www.toolmastervs.co.in/standard-deviation-and-variance-calculator/): Compute sample (s, s²) and population (σ, σ²) standard deviation, variance, mean, sum, count & min/max instantly from any list of numbers.
+- [Chi-Square Test Calculator](https://www.toolmastervs.co.in/chi-square-test-calculator/): Run Chi-Square (χ²) goodness-of-fit and independence tests free online. Displays χ² statistic, expected frequencies, degrees of freedom (df) & interpretation.
+- [Concrete Volume & Bag Estimator](https://www.toolmastervs.co.in/concrete-volume-and-bag-estimator/): Estimate exact concrete volume in cubic feet, cubic yards & cubic meters plus 50lb/60lb/80lb or 50kg cement bags needed for slabs, footings & patios.
+- [Wallpaper Roll Calculator](https://www.toolmastervs.co.in/wallpaper-roll-calculator/): Calculate exact wallpaper rolls needed for any room or feature wall including wall dimensions, doors/windows deduction, pattern repeat & waste buffer.
+- [LED Series Resistor Calculator](https://www.toolmastervs.co.in/led-series-resistor-calculator/): Calculate the exact current-limiting resistor value (Ω), nearest standard E12 resistor & power rating (Watts) for any LED circuit instantly.
+- [Reading Pace & Book Completion Date Calculator](https://www.toolmastervs.co.in/reading-pace-and-book-completion-date-calculator/): Find out exactly how many days and the finish date to complete any book based on total pages, pages already read, daily reading time & speed.
+- [Flight Distance & Great-Circle Estimator](https://www.toolmastervs.co.in/flight-distance-and-great-circle-estimator/): Calculate exact great-circle air distance between two latitude/longitude coordinates in kilometers, miles & nautical miles plus estimated flight time.
+- [YouTube 4000 Watch Hours Goal Tracker](https://www.toolmastervs.co.in/youtube-4000-watch-hours-goal-tracker/): Track exact watch hours remaining for YouTube Partner Program (4,000 public watch hours) and calculate days, views & videos needed to monetize.
+- [Instagram 3×3 Grid Splitter](https://www.toolmastervs.co.in/instagram-3x3-profile-grid-splitter/): Split any wide or square image into a seamless 3×3, 3×2, or 3×1 Instagram profile grid puzzle. Numbered upload order & instant PNG download.
+- [Aadhaar Card Masker (Hide First 8 Digits)](https://www.toolmastervs.co.in/aadhaar-card-masker/): Mask the first 8 digits of your Aadhaar card safely in your browser. Zero uploads, optional KYC watermark, drag-and-drop redaction boxes & instant PNG/JPG...
 - [UPSC / SSC / Banking Photo & Signature Resizer](https://www.toolmastervs.co.in/upsc-ssc-photo-signature-resizer/): Resize exam photos & signatures to exact SSC, UPSC, IBPS, SBI, Railway RRB & NEET/JEE size and KB limits with optional name/date strip. 100% private.
 - [Sign PDF Online Free](https://www.toolmastervs.co.in/sign-pdf-online/): Add your drawn, typed, or uploaded signature to any PDF online free. Click to place on any page, add date stamp, download instantly with zero watermark.
 - [PDF to Excel / CSV Converter](https://www.toolmastervs.co.in/pdf-to-excel-converter/): Convert PDF bank statements, invoices, and tables to Excel (.xls) and CSV locally in your browser. Zero uploads, live table preview & instant download.
-- [PDF Compressor Online Free](https://www.toolmastervs.co.in/pdf-compressor/): Compress PDF files to smaller sizes (under 100KB, 200KB, 1MB) directly in your browser without losing readability. Zero uploads & zero watermarks.
-- [Image Compressor to Target KB](https://www.toolmastervs.co.in/image-compressor-kb/): Compress JPG, PNG, and WebP images to an exact KB target (20KB, 50KB, 100KB, 200KB) automatically in your browser. Zero uploads & no quality guesswork.
-- [Background Remover Online Free](https://www.toolmastervs.co.in/background-remover/): Remove image backgrounds instantly to transparent PNG or pure white background for product listings, passports, and signatures. 100% browser-based.
+- [UPI Payment Link & QR Generator](https://www.toolmastervs.co.in/upi-payment-link/): Create free UPI deep links and scannable QR codes for any UPI ID. Works with Google Pay, PhonePe, Paytm & BHIM. 100% browser-based.
 
-## Core Navigation & Trust Pages
-- [Home](https://www.toolmastervs.co.in/): Overview, instant search across 1047 tools, country hubs, and trending utilities.
-- [All 1047 Tools Directory](https://www.toolmastervs.co.in/?view=tools): Searchable, filterable directory of all 1047 browser-based utilities.
-- [Popular Tools](https://www.toolmastervs.co.in/?view=popular): Most frequently used AI, PDF, Image, Business, and Developer tools.
-- [Tool Categories](https://www.toolmastervs.co.in/?view=categories): Browse all 20 specialized utility suites.
-- [About ToolMasterVS](https://www.toolmastervs.co.in/?page=about): Editorial accuracy standards, client-side architecture, and mission.
-- [Privacy Policy](https://www.toolmastervs.co.in/?page=privacy): Zero-upload privacy architecture, GDPR, and CCPA compliance.
-- [Cookie Policy](https://www.toolmastervs.co.in/?page=cookie-policy): Transparent browser storage and advertising preferences.
-- [Terms & Conditions](https://www.toolmastervs.co.in/?page=terms): Usage terms and disclaimers.
-- [Disclaimer](https://www.toolmastervs.co.in/?page=disclaimer): Accuracy and informational disclosures.
-- [Contact Us](https://www.toolmastervs.co.in/?page=contact): Direct support at vsindiapanel@gmail.com.
+## All Remaining Static HTML Tool Pages
+- [Age Calculator](https://www.toolmastervs.co.in/age-calculator/)
+- [AI Blog Title Generator](https://www.toolmastervs.co.in/ai-blog-title-generator/)
+- [AI Content Detector](https://www.toolmastervs.co.in/ai-content-detector/)
+- [AI Cover Letter Generator](https://www.toolmastervs.co.in/ai-cover-letter-generator/)
+- [AI Email Generator (Free)](https://www.toolmastervs.co.in/ai-email-generator/)
+- [AI Essay Writer](https://www.toolmastervs.co.in/ai-essay-writer/)
+- [AI Grammar Checker](https://www.toolmastervs.co.in/ai-grammar-checker/)
+- [AI Text Summarizer](https://www.toolmastervs.co.in/ai-text-summarizer/)
+- [Average Calculator](https://www.toolmastervs.co.in/average-calculator/)
+- [Base64 Decoder](https://www.toolmastervs.co.in/base64-decoder/)
+- [Base64 Encoder](https://www.toolmastervs.co.in/base64-encoder/)
+- [Binary to Decimal Converter](https://www.toolmastervs.co.in/binary-to-decimal/)
+- [BMI Calculator (Metric & Imperial)](https://www.toolmastervs.co.in/bmi-calculator/)
+- [BMR Calculator (Mifflin-St Jeor)](https://www.toolmastervs.co.in/bmr-basal-metabolic-rate-calculator/)
+- [Broken Link Checker](https://www.toolmastervs.co.in/broken-link-checker/)
+- [Celsius to Fahrenheit Converter](https://www.toolmastervs.co.in/celsius-to-fahrenheit/)
+- [CGPA to Percentage Calculator (India)](https://www.toolmastervs.co.in/cgpa-to-percentage-calculator-india/)
+- [Character Counter](https://www.toolmastervs.co.in/character-counter/)
+- [CM to Feet & Inches Converter](https://www.toolmastervs.co.in/cm-to-ft-in/)
+- [College Attendance Calculator (75% Rule)](https://www.toolmastervs.co.in/college-attendance-percentage-calculator-75-percent-rule/)
+- [CSS Minifier](https://www.toolmastervs.co.in/css-minifier/)
+- [Global Currency Converter](https://www.toolmastervs.co.in/currency-converter/)
+- [Days Between Dates Calculator](https://www.toolmastervs.co.in/date-difference/)
+- [Discount Calculator](https://www.toolmastervs.co.in/discount-calculator/)
+- [Loan EMI Calculator](https://www.toolmastervs.co.in/emi-calculator/)
+- [Fahrenheit to Celsius Converter](https://www.toolmastervs.co.in/fahrenheit-to-celsius/)
+- [Feet & Inches to CM Converter](https://www.toolmastervs.co.in/ft-in-to-cm/)
+- [GST / VAT / MVA Calculator](https://www.toolmastervs.co.in/gst-calculator/)
+- [HEIC to JPG / WebP Converter](https://www.toolmastervs.co.in/heic-converter/)
+- [HRA Exemption Calculator (India)](https://www.toolmastervs.co.in/hra-exemption-calculator/)
+- [HTML Minifier](https://www.toolmastervs.co.in/html-minifier/)
+- [Image Base64 Converter](https://www.toolmastervs.co.in/image-base64/)
+- [Image Color Picker](https://www.toolmastervs.co.in/image-color-picker/)
+- [Image Compressor](https://www.toolmastervs.co.in/image-compressor/)
+- [Image Compressor to Target KB](https://www.toolmastervs.co.in/image-compressor-kb/)
+- [Image Cropper](https://www.toolmastervs.co.in/image-cropper/)
+- [Image Resizer](https://www.toolmastervs.co.in/image-resizer/)
+- [Image to PDF Converter](https://www.toolmastervs.co.in/image-to-pdf/)
+- [Image to Text OCR](https://www.toolmastervs.co.in/image-to-text-ocr/)
+- [Imperial ↔ Metric Converter](https://www.toolmastervs.co.in/imperial-metric-converter/)
+- [Free Invoice Generator (PDF)](https://www.toolmastervs.co.in/invoice-generator/)
+- [JSON Diff Checker](https://www.toolmastervs.co.in/json-diff/)
+- [JSON Formatter & Validator](https://www.toolmastervs.co.in/json-formatter/)
+- [JSON Validator](https://www.toolmastervs.co.in/json-validator/)
+- [JWT Decoder](https://www.toolmastervs.co.in/jwt-decoder/)
+- [Kg to Lbs Converter (Kilograms to Pounds)](https://www.toolmastervs.co.in/kg-to-lbs/)
+- [Lbs to Kg Converter (Pounds to Kilograms)](https://www.toolmastervs.co.in/lbs-to-kg/)
+- [Loan Calculator](https://www.toolmastervs.co.in/loan-calculator/)
+- [Meta Description Checker](https://www.toolmastervs.co.in/meta-description-checker/)
+- [Passport Photo Maker (4×6 Sheet)](https://www.toolmastervs.co.in/passport-photo-maker/)
+- [Strong Password Generator](https://www.toolmastervs.co.in/password-generator/)
+- [Password Strength Checker](https://www.toolmastervs.co.in/password-strength/)
+- [PDF Compressor Online Free](https://www.toolmastervs.co.in/pdf-compressor/)
+- [PDF Editor (Annotate, Watermark & Number)](https://www.toolmastervs.co.in/pdf-editor/)
+- [PDF Lock & Unlock](https://www.toolmastervs.co.in/pdf-lock-unlock/)
+- [PDF Merger](https://www.toolmastervs.co.in/pdf-merger/)
+- [PDF Page Remover](https://www.toolmastervs.co.in/pdf-page-remover/)
+- [PDF Splitter](https://www.toolmastervs.co.in/pdf-splitter/)
+- [PDF to JPG Converter](https://www.toolmastervs.co.in/pdf-to-jpg/)
+- [PDF to Word Converter](https://www.toolmastervs.co.in/pdf-to-word/)
+- [Percentage Calculator](https://www.toolmastervs.co.in/percentage-calculator/)
+- [Photo Collage Maker](https://www.toolmastervs.co.in/photo-collage-maker/)
+- [Pre-Money & Post-Money Valuation Calculator](https://www.toolmastervs.co.in/pre-money-and-post-money-valuation-calculator/)
+- [Profit Calculator](https://www.toolmastervs.co.in/profit-calculator/)
+- [URL & Text QR Code Generator](https://www.toolmastervs.co.in/qr-code-generator/)
+- [Rent Receipt PDF Generator](https://www.toolmastervs.co.in/rent-receipt-pdf-generator/)
+- [Free ATS Resume Builder](https://www.toolmastervs.co.in/resume-builder/)
+- [Robots.txt Generator](https://www.toolmastervs.co.in/robots-txt-generator/)
+- [Schema Markup Generator](https://www.toolmastervs.co.in/schema-generator/)
+- [Scientific Calculator](https://www.toolmastervs.co.in/scientific-calculator/)
+- [SERP Snippet Preview](https://www.toolmastervs.co.in/serp-snippet-preview/)
+- [SHA-256 Hash Generator](https://www.toolmastervs.co.in/sha256-generator/)
+- [SIP Return Calculator (Mutual Funds)](https://www.toolmastervs.co.in/sip-return-calculator/)
+- [Sitemap XML Generator](https://www.toolmastervs.co.in/sitemap-generator/)
+- [Social Media Caption Generator](https://www.toolmastervs.co.in/social-caption-generator/)
+- [Income Tax Calculator (US/UK/AU/CA/IN)](https://www.toolmastervs.co.in/tax-calculator/)
+- [Text Case Converter](https://www.toolmastervs.co.in/text-case-converter/)
+- [URL Decoder](https://www.toolmastervs.co.in/url-decoder/)
+- [URL Encoder](https://www.toolmastervs.co.in/url-encoder/)
+- [UTM Link Builder](https://www.toolmastervs.co.in/utm-link-builder/)
+- [UUID Generator](https://www.toolmastervs.co.in/uuid-generator/)
+- [vCard Contact QR Code Generator](https://www.toolmastervs.co.in/vcard-qr-generator/)
+- [Wi-Fi QR Code Generator](https://www.toolmastervs.co.in/wifi-qr-generator/)
+- [Word Counter](https://www.toolmastervs.co.in/word-counter/)
+- [Word to PDF Converter](https://www.toolmastervs.co.in/word-to-pdf/)
+- [YouTube Tag Generator](https://www.toolmastervs.co.in/youtube-tag-generator/)
+- [YouTube Thumbnail Resizer](https://www.toolmastervs.co.in/youtube-thumbnail-resizer/)
 
-## 20 Tool Categories
-- [AI & Writing Tools](https://www.toolmastervs.co.in/?cat=ai) (54 tools): Includes AI Humanizer, AI Email Generator, AI Content Detector, AI Essay Writer.
-- [PDF & Document Tools](https://www.toolmastervs.co.in/?cat=pdf) (53 tools): Includes PDF Compressor, Image to PDF Converter, Resume Builder (ATS CV Maker), Invoice Generator (PDF Maker).
-- [Image & Photo Tools](https://www.toolmastervs.co.in/?cat=image) (55 tools): Includes Image Compressor, Image Compressor to Target KB, HEIC to JPG / WebP Converter, Background Remover.
-- [Text & String Tools](https://www.toolmastervs.co.in/?cat=text) (48 tools): Includes Word Counter, Character Counter, Sentence Counter, Paragraph Counter.
-- [Finance & Loan Tools](https://www.toolmastervs.co.in/?cat=calculator) (66 tools): Includes Basic Calculator, Scientific Calculator, Age Calculator, Percentage Calculator.
-- [Tax & Payroll Tools](https://www.toolmastervs.co.in/?cat=tax) (50 tools): Includes India Income Tax Calculator (New vs Old Regime), US Federal Income Tax Calculator, UK Income Tax & NI Calculator, Australia Income Tax Calculator.
-- [Currency & Crypto Tools](https://www.toolmastervs.co.in/?cat=crypto) (49 tools): Includes USD to INR Converter, INR to USD Converter, EUR to USD Converter, GBP to INR Converter.
-- [Business & E-Commerce Tools](https://www.toolmastervs.co.in/?cat=payment) (48 tools): Includes UPI Payment Link & QR Generator, Meesho Seller Profit & Margin Calculator, Markup vs Margin Converter, Break-Even Point Calculator.
-- [SEO & Marketing Tools](https://www.toolmastervs.co.in/?cat=seo) (58 tools): Includes SEO Meta Tag Generator, Meta Description Checker, Keyword Density Checker, SEO Title Generator.
-- [Social Media & YouTube Tools](https://www.toolmastervs.co.in/?cat=social) (54 tools): Includes Social Media Caption Generator, Instagram Caption Generator, Instagram Hashtag Generator, Facebook Post Formatter.
-- [Developer Tools](https://www.toolmastervs.co.in/?cat=dev) (54 tools): Includes JSON Formatter, JSON Validator, JSON Diff Checker, JWT Decoder.
-- [CSS & Design Tools](https://www.toolmastervs.co.in/?cat=design) (50 tools): Includes CSS Gradient Generator (Linear & Radial), CSS Box Shadow Generator, CSS Text Shadow Generator, CSS Glassmorphism Generator.
-- [Security & QR Tools](https://www.toolmastervs.co.in/?cat=security) (54 tools): Includes Strong Password Generator, Password Strength Checker, Random Number Generator, Random String Generator.
-- [Unit Converter Tools](https://www.toolmastervs.co.in/?cat=unit) (58 tools): Includes Imperial ↔ Metric Converter, KG to Pounds (lbs) Converter, Pounds (lbs) to KG Converter, Ounces (oz) to Grams Converter.
-- [Date, Time & Data Tools](https://www.toolmastervs.co.in/?cat=datetime) (46 tools): Includes Add / Subtract Days to Date Calculator, Business / Working Days Calculator, Day of the Week Finder, Week Number of Year Calculator.
-- [Math & Statistics Tools](https://www.toolmastervs.co.in/?cat=math) (47 tools): Includes Percentage Increase & Decrease Calculator, Percentage Difference Calculator, Fraction Calculator, Fraction to Decimal & Percent Converter.
-- [Construction & Home Tools](https://www.toolmastervs.co.in/?cat=construction) (50 tools): Includes Concrete Volume & Bag Estimator, Cement, Sand & Aggregate Ratio Calculator, Brick & Mortar Wall Calculator, Concrete Block (CMU) Wall Calculator.
-- [Health & Fitness Tools](https://www.toolmastervs.co.in/?cat=health) (49 tools): Includes BMR (Basal Metabolic Rate) Calculator, TDEE (Daily Calorie Expenditure) Calculator, Calorie Deficit Weight Loss Calculator, Weight Gain & Lean Bulk Calorie Calculator.
-- [Education & Student Tools](https://www.toolmastervs.co.in/?cat=education) (50 tools): Includes CGPA to Percentage Calculator (India), Percentage to CGPA Converter, SGPA Semester Calculator, US 4.0 Scale GPA Calculator.
-- [Audio, Video, Legal & Everyday](https://www.toolmastervs.co.in/?cat=lifestyle) (50 tools): Includes Browser Voice Recorder (WAV/WebM), Microphone & Speaker Test Tool, Webcam Test & Snapshot Tool, Audio Tone & Frequency Generator.
-
-## Flagship & Most Popular Tools
-- [AI Humanizer](https://www.toolmastervs.co.in/?tool=ai-humanizer): Rewrite robotic AI-generated text into natural, human-sounding prose with zero API limits and 100% privacy.
-- [AI Email Generator](https://www.toolmastervs.co.in/?tool=ai-email-generator): Generate ready-to-send professional, sales, job application, follow-up and client emails instantly without any API.
-- [AI Content Detector](https://www.toolmastervs.co.in/?tool=ai-content-detector): Analyze any text for AI-generated writing patterns, burstiness, lexical diversity and common AI clichés locally in your browser.
-- [AI Essay Writer](https://www.toolmastervs.co.in/?tool=ai-essay-writer): Generate structured, multi-paragraph academic or editorial essays with thesis, body arguments and conclusion — 100% free in your browser.
-- [AI Paragraph Rewriter](https://www.toolmastervs.co.in/?tool=ai-paragraph-rewriter): Paraphrase and rewrite paragraphs in Fluency, Simple, Formal, or Concise styles instantly in your browser.
-- [AI Text Summarizer](https://www.toolmastervs.co.in/?tool=ai-text-summarizer): Condense long articles, notes and reports into concise paragraphs or key bullet points locally using sentence importance scoring.
-- [AI Grammar Checker](https://www.toolmastervs.co.in/?tool=ai-grammar-checker): Check text for common grammar mistakes, repeated words, capitalization issues, passive voice and typos — with 1-click auto-corrected output.
-- [AI Cover Letter Generator](https://www.toolmastervs.co.in/?tool=ai-cover-letter-generator): Create a tailored, recruiter-ready job application cover letter in seconds — with instant copy and printable download.
-- [AI Blog Title Generator](https://www.toolmastervs.co.in/?tool=ai-blog-title-generator): Generate 18 high-CTR, SEO-friendly blog post headlines across Listicles, How-To Guides, Comparisons and Mistakes templates.
-- [PDF Compressor](https://www.toolmastervs.co.in/?tool=pdf-compressor): Compress PDF files (or convert & compress scanned images to small PDFs) directly in your browser without uploading files.
-- [Image to PDF Converter](https://www.toolmastervs.co.in/?tool=image-to-pdf): Convert any JPG, PNG or WebP image into a crisp A4 or exact-fit PDF document instantly in your browser.
-- [Resume Builder (ATS CV Maker)](https://www.toolmastervs.co.in/?tool=resume-builder): Build a clean, ATS-friendly Resume / CV in seconds with live preview and instant Save-as-PDF printable download.
-- [Invoice Generator (PDF Maker)](https://www.toolmastervs.co.in/?tool=invoice-generator): Create professional multi-currency invoices with automatic Tax/GST/VAT calculation and instant printable PDF export.
-- [PDF to Word Converter](https://www.toolmastervs.co.in/?tool=pdf-to-word): Extract text from any PDF page-by-page locally in your browser and download an editable Microsoft Word (.doc) document.
-- [Word to PDF Converter](https://www.toolmastervs.co.in/?tool=word-to-pdf): Convert Microsoft Word (.docx) or text documents into clean paginated A4 PDF files directly in your browser.
-- [PDF Merger](https://www.toolmastervs.co.in/?tool=pdf-merger): Combine two or more PDF files into one clean, lossless PDF document locally in your browser.
-- [PDF Splitter](https://www.toolmastervs.co.in/?tool=pdf-splitter): Extract specific pages or page ranges (e.g., 1-3, 5, odd, even) from any PDF into a new lossless PDF file.
-- [PDF to JPG Converter](https://www.toolmastervs.co.in/?tool=pdf-to-jpg): Render every page of a PDF file into high-resolution downloadable JPG images directly in your browser.
-- [PDF Editor (Annotate, Watermark & Number)](https://www.toolmastervs.co.in/?tool=pdf-editor): Add custom text stamps, headers, footers, diagonal watermarks and automatic page numbers to any PDF locally.
-- [PDF Page Remover](https://www.toolmastervs.co.in/?tool=pdf-page-remover): Delete specific unwanted pages or page ranges from any PDF file losslessly in your browser.
-- [PDF Lock & Unlock](https://www.toolmastervs.co.in/?tool=pdf-lock-unlock): Unlock a password-protected PDF (with your password) or create a flattened read-only protected PDF with optional stamp locally.
-- [Word Counter](https://www.toolmastervs.co.in/?tool=word-counter): Count words, characters, sentences and paragraphs with instant reading and speaking time estimates.
-- [Character Counter](https://www.toolmastervs.co.in/?tool=character-counter): Count total characters, characters without spaces, letters, digits, spaces and symbols instantly.
-- [Text Case Converter](https://www.toolmastervs.co.in/?tool=text-case-converter): Convert text between UPPERCASE, lowercase, Title Case, Sentence case, alternating and inverse case.
-- [Image Compressor](https://www.toolmastervs.co.in/?tool=image-compressor): Compress JPG, PNG and WebP images right in your browser with adjustable quality.
-- [Image Compressor to Target KB](https://www.toolmastervs.co.in/?tool=image-compressor-kb): Automatically compress JPG, PNG or WebP images under an exact target size like 50KB, 100KB or 200KB.
-- [HEIC to JPG / WebP Converter](https://www.toolmastervs.co.in/?tool=heic-converter): Convert iPhone HEIC / HEIF photos to JPG, WebP or PNG directly in your browser without uploading files.
-- [Background Remover](https://www.toolmastervs.co.in/?tool=background-remover): Remove solid or studio photo backgrounds locally in your browser — export as Transparent PNG or Pure White background.
-- [YouTube Thumbnail Resizer](https://www.toolmastervs.co.in/?tool=youtube-thumbnail-resizer): Resize & crop any photo to exact YouTube Thumbnail (1280×720), Shorts (1080×1920), Channel Banner or Meesho 1000×1000 under 2MB.
-- [Photo Collage Maker](https://www.toolmastervs.co.in/?tool=photo-collage-maker): Combine 2 to 6 photos into a clean side-by-side, grid, or vertical strip collage with customizable spacing and background color.
-- [Image to Text OCR](https://www.toolmastervs.co.in/?tool=image-to-text-ocr): Extract editable text from screenshots, scanned documents and photos locally in your browser using client-side OCR.
-- [Passport Photo Maker](https://www.toolmastervs.co.in/?tool=passport-photo-maker): Create exact 300-DPI passport & visa photos (India/EU 35×45mm, US 2×2 in, Canada 50×70mm) plus a ready-to-print 4×6 inch photo sheet.
-- [Age Calculator](https://www.toolmastervs.co.in/?tool=age-calculator): Calculate your exact age in years, months, days, weeks and hours with next birthday countdown.
-- [GST / VAT / MVA Calculator](https://www.toolmastervs.co.in/?tool=gst-calculator): Calculate GST, UK VAT (20%), AU GST (10%), CA HST, Switzerland VAT (8.1%), Norway MVA (25%) or India GST — inclusive or exclusive.
-- [Currency Converter](https://www.toolmastervs.co.in/?tool=currency-converter): Convert between 20 major world currencies (USD, EUR, GBP, CHF, NOK, AUD, CAD, INR & more) instantly offline with custom rate option.
-- [Income Tax Calculator (US/UK/AU/CA/IN)](https://www.toolmastervs.co.in/?tool=tax-calculator): Estimate annual income tax, effective tax rate and monthly take-home pay for USA, Australia, Canada, UK and India.
-- [Days Between Dates Calculator](https://www.toolmastervs.co.in/?tool=date-difference): Calculate exact days, weekdays (working days), weekends, weeks, months and years between two dates.
-- [SEO Meta Tag Generator](https://www.toolmastervs.co.in/?tool=meta-tag-generator): Generate complete Google-ready SEO HTML meta tags, Open Graph, Twitter Card & canonical tags in one click.
-- [YouTube Tag Generator](https://www.toolmastervs.co.in/?tool=youtube-tag-generator): Generate optimised YouTube video tags from your main topic.
-- [SERP Snippet Preview](https://www.toolmastervs.co.in/?tool=serp-snippet-preview): Preview how your page title, URL breadcrumb and meta description appear on Google Desktop & Mobile search results with pixel-width validation.
-- [UTM Link Builder](https://www.toolmastervs.co.in/?tool=utm-link-builder): Build clean, GA4-ready UTM campaign tracking links for Google Ads, Facebook, Instagram, YouTube and email newsletters.
-- [Broken Link Checker](https://www.toolmastervs.co.in/?tool=broken-link-checker): Paste HTML code or a list of URLs to audit for malformed links, empty anchors, insecure HTTP URLs, duplicates and bad protocols.
-- [JSON Formatter](https://www.toolmastervs.co.in/?tool=json-formatter): Format, indent and beautify JSON with configurable spacing locally in your browser.
-- [JSON Diff Checker](https://www.toolmastervs.co.in/?tool=json-diff): Compare two JSON objects or arrays and highlight added, removed and changed keys instantly.
-- [JWT Decoder](https://www.toolmastervs.co.in/?tool=jwt-decoder): Decode and inspect JSON Web Tokens (JWT) header, payload and expiration locally without sending tokens to any server.
-
-## Full Index
-- [Complete 1047-Tool Reference (llms-full.txt)](https://www.toolmastervs.co.in/llms-full.txt): Exhaustive list of every tool URL, category, and description on ToolMasterVS.
+## Top Categories & Core Trust Pages
+- [All Tools](https://www.toolmastervs.co.in/?view=tools): Browse and filter all 1,047 free browser tools.
+- [Categories](https://www.toolmastervs.co.in/?view=categories): Explore all 20 tool categories.
+- [AI & Writing Tools](https://www.toolmastervs.co.in/?cat=ai) · [Image & Photo Tools](https://www.toolmastervs.co.in/?cat=image) · [CSS & Design Tools](https://www.toolmastervs.co.in/?cat=design) · [Construction & Home](https://www.toolmastervs.co.in/?cat=construction) · [Tax & Payroll](https://www.toolmastervs.co.in/?cat=tax) · [Business & E-Commerce](https://www.toolmastervs.co.in/?cat=payment) · [Health & Fitness](https://www.toolmastervs.co.in/?cat=health) · [Security & QR](https://www.toolmastervs.co.in/?cat=security)
+- [About](https://www.toolmastervs.co.in/?page=about) · [Privacy Policy](https://www.toolmastervs.co.in/?page=privacy) · [Contact](https://www.toolmastervs.co.in/?page=contact)

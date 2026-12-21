@@ -8,12 +8,12 @@
   "theme_color": "#0a5d68",
   "icons": [
     {
-      "src": "/android-chrome-192x192.png?v=20261220v2",
+      "src": "/android-chrome-192x192.png?v=20261221v4",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/android-chrome-512x512.png?v=20261220v2",
+      "src": "/android-chrome-512x512.png?v=20261221v4",
       "sizes": "512x512",
       "type": "image/png"
     }

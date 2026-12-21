@@ -10,6 +10,8 @@ Disallow: /*?download=
 Disallow: /toolmastervs-site.zip
 Disallow: /ToolMasterVS.zip
 Disallow: /ToolMasterVS.html
+Disallow: /VstoolMaster.zip
+Disallow: /VstoolMaster.html
 
 User-agent: Googlebot-Image
 Allow: /
@@ -27,6 +29,8 @@ Disallow: /*?download=
 Disallow: /toolmastervs-site.zip
 Disallow: /ToolMasterVS.zip
 Disallow: /ToolMasterVS.html
+Disallow: /VstoolMaster.zip
+Disallow: /VstoolMaster.html
 
 User-agent: DuckDuckBot
 Allow: /
@@ -34,6 +38,8 @@ Disallow: /*?download=
 Disallow: /toolmastervs-site.zip
 Disallow: /ToolMasterVS.zip
 Disallow: /ToolMasterVS.html
+Disallow: /VstoolMaster.zip
+Disallow: /VstoolMaster.html
 
 # GEO / Generative AI Search Crawlers (ChatGPT Search, Perplexity, Claude, Gemini, Apple)
 User-agent: OAI-SearchBot
@@ -42,6 +48,8 @@ Disallow: /*?download=
 Disallow: /toolmastervs-site.zip
 Disallow: /ToolMasterVS.zip
 Disallow: /ToolMasterVS.html
+Disallow: /VstoolMaster.zip
+Disallow: /VstoolMaster.html
 
 User-agent: GPTBot
 Allow: /
@@ -49,6 +57,8 @@ Disallow: /*?download=
 Disallow: /toolmastervs-site.zip
 Disallow: /ToolMasterVS.zip
 Disallow: /ToolMasterVS.html
+Disallow: /VstoolMaster.zip
+Disallow: /VstoolMaster.html
 
 User-agent: ChatGPT-User
 Allow: /
@@ -59,6 +69,8 @@ Disallow: /*?download=
 Disallow: /toolmastervs-site.zip
 Disallow: /ToolMasterVS.zip
 Disallow: /ToolMasterVS.html
+Disallow: /VstoolMaster.zip
+Disallow: /VstoolMaster.html
 
 User-agent: ClaudeBot
 Allow: /
@@ -66,6 +78,8 @@ Disallow: /*?download=
 Disallow: /toolmastervs-site.zip
 Disallow: /ToolMasterVS.zip
 Disallow: /ToolMasterVS.html
+Disallow: /VstoolMaster.zip
+Disallow: /VstoolMaster.html
 
 User-agent: Claude-Web
 Allow: /
@@ -91,3 +105,4 @@ Disallow: /ToolMasterVS.zip
 Disallow: /ToolMasterVS.html
 
 Sitemap: https://www.toolmastervs.co.in/sitemap.xml
+Agentmap: https://www.toolmastervs.co.in/.well-known/ard.json

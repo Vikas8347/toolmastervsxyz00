@@ -2,12 +2,12 @@
   "name": "ToolMasterVS WebMCP Toolkit",
   "version": "2.0.0",
   "homepage": "https://www.toolmastervs.co.in/",
-  "description": "Client-side WebMCP tools and declarative forms exposing 1,043 free, privacy-first browser utilities across 20 categories on ToolMasterVS.",
+  "description": "Client-side WebMCP tools and declarative forms exposing 1,047 free, privacy-first browser utilities across 20 categories on ToolMasterVS.",
   "privacy": "100% client-side execution; zero server uploads; zero registration required.",
   "tools": [
     {
       "name": "search_toolmastervs_tools",
-      "description": "Search across all 1,043 free online tools on ToolMasterVS by keyword, task, or category.",
+      "description": "Search across all 1,047 free online tools on ToolMasterVS by keyword, task, or category.",
       "inputSchema": {
         "type": "object",
         "properties": {
