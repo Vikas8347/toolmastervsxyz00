@@ -105,4 +105,3 @@ Disallow: /ToolMasterVS.zip
 Disallow: /ToolMasterVS.html
 
 Sitemap: https://www.toolmastervs.co.in/sitemap.xml
-Agentmap: https://www.toolmastervs.co.in/.well-known/ard.json
